@@ -29,7 +29,7 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 
 - **MySpec — MCP Server**
   - An open-source MCP (Model Context Protocol) server that lets AI coding assistants work from a project's written specs
-  - Next step: evolving it into an agent loop that checks code against those specs
+  - Evolving it into an agent loop that checks code against those specs
 
 - **Other**
   - Odoo task module (Python), personal portfolio site
@@ -39,16 +39,12 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 ## 🛠️ Skills & Technologies
 
 **Comfortable with (used in real projects)**
-- **Languages:** TypeScript, JavaScript
+- **Languages:** TypeScript, JavaScript , Puthon 
 - **Backend:** Node.js, Express.js, REST API design, JWT authentication, validation & error handling
 - **Databases & Caching:** PostgreSQL, MongoDB (Mongoose), Redis
 - **Frontend & Mobile:** React, Redux, React Native (Expo), HTML/CSS
-- **Tools:** Git, GitHub/GitLab, Jest, Supertest, n8n
-
-**Learning right now**
-- **Python:** used for an Odoo module, now going deeper through my Data Science / AI / ML course
-- **AWS:** studying for the Developer – Associate exam, deploying my own projects
-- **Docker, AI/ML and LLM apps:** in progress
+- **Tools:** Git, GitHub/GitLab, Jest, Supertest, n8n , docker and LLM apps
+- **AWS:** studying for the Developer – Associate exam, deploying my own projects:** in progress
 
 ---
 
@@ -61,12 +57,12 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 ## 💼 Experience & Training
 
 - **IT / Infrastructure — Mega Smart**
-  - Hands-on IT and infrastructure work: [one line on what you learned, e.g. Linux, servers, networking]
+  - Hands-on IT and infrastructure work: servers, networking , trubleshooting
 
 - **Cloud Services Management and Operation — National Telecommunication Institute (NTI)**
   - Training in cloud and infrastructure management and operations
 
-- **Data Science, AI & Machine Learning (100 Hours) — Andalusia Academy** (in progress)
+- **Data Science, AI & Machine Learning (100 Hours) — Andalusia Academy** 
   - Python, ML, LLMs and RAG, with a deployed ML/LLM capstone project
 
 - **React Front-end Web Developer — Digital Egypt Pioneers Initiative (DEPI)**
