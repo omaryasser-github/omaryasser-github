@@ -8,7 +8,7 @@
 
 ## 👨‍💻 Profile
 
-Computer Science graduate (AAST, 2026) focused on backend development with Node.js and TypeScript, and comfortable building full-stack web and mobile apps. I build REST APIs, authentication flows and databases, and I enjoy shipping features end to end. Currently working on a freelance backend project, preparing for the AWS Certified Developer – Associate exam, and studying AI/ML.
+Computer Science graduate (AAST, 2026) focused on backend development with Node.js and TypeScript, and comfortable building full-stack web and mobile apps. I build REST APIs, authentication flows and databases, and I enjoy shipping features end to end. Currently working on a freelance backend project, preparing for the AWS Certified Developer – Associate exam, and studying Python, AI and ML.
 
 ---
 
@@ -27,8 +27,9 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
   - MERN with TypeScript on the backend, JWT + HttpOnly cookies, rate limiting, Redis cache
   - Frontend: React, Redux, TypeScript, Formik, Zod; role-based access and admin dashboard
 
-- **MySpec — MCP server**
-  - An MCP server for working with project specs
+- **MySpec — MCP Server**
+  - An open-source MCP (Model Context Protocol) server that lets AI coding assistants work from a project's written specs
+  - Next step: evolving it into an agent loop that checks code against those specs
 
 - **Other**
   - Odoo task module (Python), personal portfolio site
@@ -37,12 +38,17 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 
 ## 🛠️ Skills & Technologies
 
-- **Languages:** TypeScript, JavaScript, Python
+**Comfortable with (used in real projects)**
+- **Languages:** TypeScript, JavaScript
 - **Backend:** Node.js, Express.js, REST API design, JWT authentication, validation & error handling
 - **Databases & Caching:** PostgreSQL, MongoDB (Mongoose), Redis
 - **Frontend & Mobile:** React, Redux, React Native (Expo), HTML/CSS
 - **Tools:** Git, GitHub/GitLab, Jest, Supertest, n8n
-- **Learning (in progress):** AWS, Docker, AI/ML and LLM apps
+
+**Learning right now**
+- **Python:** used for an Odoo module, now going deeper through my Data Science / AI / ML course
+- **AWS:** studying for the Developer – Associate exam, deploying my own projects
+- **Docker, AI/ML and LLM apps:** in progress
 
 ---
 
@@ -52,9 +58,18 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 
 ---
 
-## 💼 Experience
+## 💼 Experience & Training
 
-- **React Front-end Web Developer** — Digital Egypt Pioneers Initiative (DEPI)
+- **IT / Infrastructure — Mega Smart**
+  - Hands-on IT and infrastructure work: [one line on what you learned, e.g. Linux, servers, networking]
+
+- **Cloud Services Management and Operation — National Telecommunication Institute (NTI)**
+  - Training in cloud and infrastructure management and operations
+
+- **Data Science, AI & Machine Learning (100 Hours) — Andalusia Academy** (in progress)
+  - Python, ML, LLMs and RAG, with a deployed ML/LLM capstone project
+
+- **React Front-end Web Developer — Digital Egypt Pioneers Initiative (DEPI)**
   - Built interactive websites and contributed to full-stack MERN apps with Redux
 
 ---
@@ -66,7 +81,6 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
 - Cloud Services Management and Operation — NTI
 - React front-end Web Developer — DEPI
 - AWS Certified Developer – Associate — in progress
-- Data Science, AI & Machine Learning (Andalusia Academy) — in progress
 
 ---
 
@@ -83,7 +97,3 @@ Computer Science graduate (AAST, 2026) focused on backend development with Node.
     <img src="https://img.icons8.com/ios/50/000000/internet--v1.png" alt="Portfolio" width="48" height="48"/>
   </a>
 </p>
-
----
-
-> ⭐️ Check out my pinned repositories below for more projects!
